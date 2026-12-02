@@ -105,4 +105,8 @@ install(
 )
 
 ecm_qt_install_logging_categories(EXPORT LIBGRANTLEETHEME FILE grantleetheme.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
-ecm_generate_qdoc(KPim6GrantleeTheme grantleetheme.qdocconf)
+ecm_generate_qdoc(KPim6GrantleeTheme grantleetheme.qdocconf
+    HEADERS
+        ${GrantleeTheme_HEADERS}
+        grantleetheme_qdocmoduleheader.h
+)
