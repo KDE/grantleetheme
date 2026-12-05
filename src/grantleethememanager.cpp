@@ -17,6 +17,7 @@
 #include <KSharedConfig>
 #include <KToggleAction>
 #include <QAction>
+#include <kconfig_version.h>
 
 #include <QActionGroup>
 #include <QDir>
@@ -207,7 +208,11 @@ public:
             KSharedConfig::Ptr config = KSharedConfig::openConfig();
             KConfigGroup group = config->group(applicationType);
             group.writeEntry(QStringLiteral("themeName"), act->data().toString());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            config->syncNow();
+#else
             config->sync();
+#endif
         }
     }
 
