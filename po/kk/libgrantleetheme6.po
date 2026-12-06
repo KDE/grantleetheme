@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 19:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
 "PO-Revision-Date: 2013-09-17 03:57+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -42,7 +42,7 @@ msgstr ""
 msgid "Template rendering error"
 msgstr ""
 
-#: grantleethememanager.cpp:45
+#: grantleethememanager.cpp:46
 #, fuzzy, kde-format
 #| msgid "Download New Themes..."
 msgid "Download new Templates…"

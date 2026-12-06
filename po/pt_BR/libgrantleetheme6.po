@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libgrantleetheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 19:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
 "PO-Revision-Date: 2025-02-05 23:49-0300\n"
 "Last-Translator: Guilherme Marçal Silva <guimarcalsilva@gmail.com>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -45,7 +45,7 @@ msgstr "Erro no análise do modelo"
 msgid "Template rendering error"
 msgstr "Erro de processamento do modelo"
 
-#: grantleethememanager.cpp:45
+#: grantleethememanager.cpp:46
 #, kde-format
 msgid "Download new Templates…"
 msgstr "Baixar novos modelos…"

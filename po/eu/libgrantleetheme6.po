@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grantleetheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 19:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
 "PO-Revision-Date: 2025-07-23 13:58+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -45,7 +45,7 @@ msgstr "Txantiloiaren azterketa sintaktikoren akatsa"
 msgid "Template rendering error"
 msgstr "Txantiloia errendatzeko errorea"
 
-#: grantleethememanager.cpp:45
+#: grantleethememanager.cpp:46
 #, kde-format
 msgid "Download new Templates…"
 msgstr "Zama-jaitsi txantiloi berriak…"

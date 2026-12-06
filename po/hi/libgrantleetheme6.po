@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grantleetheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 19:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
 "PO-Revision-Date: 2024-12-15 19:32+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
@@ -45,7 +45,7 @@ msgstr "साँचा पारसिंग त्रुटि"
 msgid "Template rendering error"
 msgstr "साँचा रेंडरिंग त्रुटि"
 
-#: grantleethememanager.cpp:45
+#: grantleethememanager.cpp:46
 #, fuzzy, kde-format
 #| msgid "Download new Templates..."
 msgid "Download new Templates…"

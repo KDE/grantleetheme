@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libgrantleetheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 19:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
 "PO-Revision-Date: 2017-05-07 21:01+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -43,7 +43,7 @@ msgstr "Greška raščlanjivanja šablona"
 msgid "Template rendering error"
 msgstr "Greška renderovanja šablona"
 
-#: grantleethememanager.cpp:45
+#: grantleethememanager.cpp:46
 #, fuzzy, kde-format
 #| msgid "Download New Themes..."
 msgid "Download new Templates…"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grantleetheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 19:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
 "PO-Revision-Date: 2024-06-09 11:19+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -43,7 +43,7 @@ msgstr "Eroare de parcurgere a șablonului"
 msgid "Template rendering error"
 msgstr "Eroare de randare a șablonului"
 
-#: grantleethememanager.cpp:45
+#: grantleethememanager.cpp:46
 #, kde-format
 msgid "Download new Templates…"
 msgstr "Descarcă șabloane noi…"

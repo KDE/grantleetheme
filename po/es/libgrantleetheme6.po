@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 19:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
 "PO-Revision-Date: 2024-05-12 12:03+0200\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -43,7 +43,7 @@ msgstr "Error de análisis de la plantilla"
 msgid "Template rendering error"
 msgstr "Error de representación de la plantilla"
 
-#: grantleethememanager.cpp:45
+#: grantleethememanager.cpp:46
 #, kde-format
 msgid "Download new Templates…"
 msgstr "Descargar nuevas plantillas..."

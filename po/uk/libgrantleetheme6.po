@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libgrantleetheme\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 19:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
 "PO-Revision-Date: 2024-05-12 08:56+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian\n"
@@ -45,7 +45,7 @@ msgstr "Помилка під час оброби шаблону"
 msgid "Template rendering error"
 msgstr "Помилка під час спроби показу шаблону"
 
-#: grantleethememanager.cpp:45
+#: grantleethememanager.cpp:46
 #, kde-format
 msgid "Download new Templates…"
 msgstr "Отримати нові шаблони…"
