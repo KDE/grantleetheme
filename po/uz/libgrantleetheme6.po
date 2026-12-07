@@ -1,0 +1,47 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libgrantleetheme6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-05 18:48+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: grantleetheme.cpp:74
+#, kde-format
+msgid "Template"
+msgstr "Şablon"
+
+#: grantleetheme.cpp:74
+#, kde-format
+msgid "Error message"
+msgstr "Xatolik xabari"
+
+#: grantleetheme.cpp:80
+#, kde-format
+msgid "(null template)"
+msgstr "(böş şablon)"
+
+#: grantleetheme.cpp:188
+#, kde-format
+msgid "Template parsing error"
+msgstr "Şablonni tahlil qilişda xatolik"
+
+#: grantleetheme.cpp:193
+#, kde-format
+msgid "Template rendering error"
+msgstr "Şablonni aks ettirişda xatolik"
+
+#: grantleethememanager.cpp:46
+#, kde-format
+msgid "Download new Templates…"
+msgstr "Yangi şablonlarni yuklab oliş…"
