@@ -58,7 +58,6 @@ target_link_libraries(
     PUBLIC
         KF6::TextTemplate
     PRIVATE
-        KF6::NewStuffCore
         KF6::I18n
         KF6::NewStuffWidgets
         KF6::ConfigCore
