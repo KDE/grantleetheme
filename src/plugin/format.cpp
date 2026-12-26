@@ -29,7 +29,7 @@ QVariant KFormatDateTimeFilter::doFilter(const QVariant &input, const QVariant &
     }
 
 #if KCOREADDONS_VERSION >= QT_VERSION_CHECK(6, 32, 0)
-    KFormat::TimeFormatOptions opts = {};
+    KFormat::TimeFormatOptions opts;
     const auto me = QMetaEnum::fromType<KFormat::TimeFormatOptions>();
     for (int i = 0; i < me.keyCount(); ++i) {
         if (!arguments.contains(QLatin1StringView(me.key(i)))) {
