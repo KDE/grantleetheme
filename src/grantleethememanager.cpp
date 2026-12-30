@@ -51,9 +51,12 @@ public:
             separatorAction->setSeparator(true);
         }
 
-        q->connect(watch, &KDirWatch::dirty, q, [this]() {
+        const auto onChanged = [this]() {
             directoryChanged();
-        });
+        };
+        q->connect(watch, &KDirWatch::dirty, q, onChanged);
+        q->connect(watch, &KDirWatch::created, q, onChanged);
+        q->connect(watch, &KDirWatch::deleted, q, onChanged);
         updateThemesPath(true);
 
         // Migrate the old configuration format that only support mail and addressbook
